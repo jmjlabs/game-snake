@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>game-snake | @jmjlabs Grid Kinematics & Pathfinding Engine</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="layout">
+    <header class="topbar">
+      <div class="brand">
+        <span class="badge">jmjlabs</span>
+        <h1>game-snake</h1>
+      </div>
+      <div class="controls">
+        <label class="control-group">
+          <span>Topology</span>
+          <select id="topology-select" aria-label="Arena Topology">
+            <option value="bounded" selected>Bounded Walls</option>
+            <option value="toroidal">Toroidal Wrap</option>
+          </select>
+        </label>
+        <button id="autopilot-btn" type="button" class="btn">Autopilot: Off</button>
+        <button id="sound-btn" type="button" class="btn">Audio: On</button>
+        <button id="reset-btn" type="button" class="btn btn-primary">Reset Grid</button>
+      </div>
+    </header>
+
+    <section class="hud-strip">
+      <div>SCORE: <strong id="score-val">0</strong></div>
+      <div>BEST: <strong id="best-val">0</strong></div>
+      <div>OCCUPANCY: <strong id="occ-val">0.8%</strong></div>
+      <div>PACE: <strong id="pace-val">9.0 Hz</strong></div>
+    </section>
+
+    <section class="stage-wrap">
+      <canvas id="snake-canvas" width="640" height="640" aria-label="Snake Grid"></canvas>
+    </section>
+
+    <footer class="statusbar">
+      <div class="keyhints">
+        <span><strong>Steer:</strong> WASD / Arrow Keys / Touch Swipe</span>
+        <span><strong>Pause / Start:</strong> Space / P</span>
+        <span><strong>Solver:</strong> BFS + Tail-Reachability Guard</span>
+      </div>
+    </footer>
+  </main>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

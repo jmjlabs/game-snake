@@ -1,0 +1,16 @@
+{
+  "name": "@jmjlabs/game-snake",
+  "version": "1.0.0",
+  "description": "Grid-deterministic HTML5 Canvas Snake engine with buffered turn queue, O(1) spatial occupancy tracking, and BFS safety-verified autopilot.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "bun run scripts/build.ts",
+    "test": "bun test",
+    "lint": "bunx tsc --noEmit"
+  },
+  "devDependencies": {
+    "bun-types": "^1.2.0",
+    "typescript": "^5.7.0"
+  }
+}
